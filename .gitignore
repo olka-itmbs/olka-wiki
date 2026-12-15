@@ -1,0 +1,7 @@
+# Niemals ins Wiki
+config.json
+*.key
+.env
+analysen/
+kunden/
+site/

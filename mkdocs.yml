@@ -1,0 +1,25 @@
+site_name: OLKA-Wiki
+site_description: Internes Wiki – Oliver Kastler IT-Modern Business Solutions
+docs_dir: .
+theme:
+  name: material
+  language: de
+  palette:
+    primary: indigo
+    accent: orange
+nav:
+  - Start: README.md
+  - Tools:
+      - Doku-Tool: tools/doku-tool/README.md
+      - Projekt-Assistent: tools/projekt-assistent/README.md
+      - Infrastrukturanalyse: tools/infrastrukturanalyse/README.md
+      - KI-Cockpit:
+          - Übersicht: tools/ki-cockpit/README.md
+          - Konzept: tools/ki-cockpit/konzept.md
+          - Docker-Testumgebung: tools/ki-cockpit/docker-testumgebung.md
+      - Kunden-Leistungs-Matrix: tools/kunden-leistungs-matrix/README.md
+      - Kalkulation: tools/kalkulation/README.md
+      - Fehler-Hilfe: tools/fehler-hilfe/README.md
+      - Morgen-Briefing: tools/morgen-briefing/README.md
+  - Offene Punkte: offene-punkte.md
+  - Vorlage: _vorlagen/tool-seite.md
